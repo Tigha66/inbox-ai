@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InboxAI - B2B Email Management Service</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%); }
+    .gradient-text { background: linear-gradient(135deg, #60a5fa, #3b82f6, #2563eb); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .card-glow { box-shadow: 0 0 40px rgba(96, 165, 250, 0.15); }
+    .feature-card { transition: all 0.3s ease; }
+    .feature-card:hover { transform: translateY(-5px); }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+  <nav class="fixed top-0 w-full z-50 bg-gray-950/80 backdrop-blur-lg border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-gradient-to-br from-blue-400 to-blue-600 rounded-xl flex items-center justify-center">
+          <i class="fas fa-inbox text-white"></i>
+        </div>
+        <span class="text-xl font-bold">InboxAI</span>
+      </div>
+      <a href="#contact" class="bg-blue-500 px-5 py-2 rounded-full font-medium hover:bg-blue-400">Get Started</a>
+    </div>
+  </nav>
+
+  <section class="gradient-bg min-h-screen flex items-center justify-center pt-20">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 bg-blue-500/20 px-4 py-2 rounded-full text-sm mb-8">
+        <span class="w-2 h-2 bg-blue-400 rounded-full animate-pulse"></span>
+        <span>B2B Email Management Service</span>
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold mb-6">Never Miss<br><span class="gradient-text">An Important Email</span></h1>
+      <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">We manage your business inbox so you can focus on closing deals. AI-powered prioritization, drafting, and coordination.</p>
+      <a href="#pricing" class="bg-blue-500 text-white px-8 py-4 rounded-full font-bold hover:bg-blue-400">View Pricing</a>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gray-900">
+    <div class="max mx-auto px-6">
+      -w-6xl<h2 class="text-4xl font-bold text-center mb-12">What We Do</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <div class="w-14 h-14 bg-blue-500/20 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-envelope text-2xl text-blue-400"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Connect Your Email</h3>
+          <p class="text-gray-400">Securely connect Gmail, Outlook, or any business email. We never share your data.</p>
+        </div>
+        
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <div class="w-14 h-14 bg-blue-500/20 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-filter text-2xl text-blue-400"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Smart Classification</h3>
+          <p class="text-gray-400">AI automatically categorizes: urgent, client, vendor, newsletter, spam. You see what matters.</p>
+        </div>
+        
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <div class="w-14 h-14 bg-blue-500/20 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-pen text-2xl text-blue-400"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Draft Responses</h3>
+          <p class="text-gray-400">We draft professional replies matching your tone. You approve or edit before sending.</p>
+        </div>
+        
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <div class="w-14 h-14 bg-blue-500/20 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-calendar-check text-2xl text-blue-400"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Meeting Coordination</h3>
+          <p class="text-gray-400">AI handles scheduling. Proposes times, sends invites, manages calendars automatically.</p>
+        </div>
+        
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <div class="w-14 h-14 bg-blue-500/20 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-flag text-2xl text-blue-400"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Priority Flagging</h3>
+          <p class="text-gray-400">Only you see what needs human attention. Everything else is handled.</p>
+        </div>
+        
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <div class="w-14 h-14 bg-blue-500/20 rounded-xl flex items-center justify-center mb-4">
+            <i class="fas fa-shield-alt text-2xl text-blue-400"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Secure & Private</h3>
+          <p class="text-gray-400">Enterprise-grade security. Your data never trains our models. SOC2 compliant.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gray-800">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">Perfect For</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="text-center p-6">
+          <div class="text-4xl mb-4">📈</div>
+          <h3 class="text-xl font-bold">Marketing Agencies</h3>
+          <p class="text-gray-400 mt-2">Manage client communications, campaign inquiries, and vendor relationships.</p>
+        </div>
+        <div class="text-center p-6">
+          <div class="text-4xl mb-4">💼</div>
+          <h3 class="text-xl font-bold">Consulting Firms</h3>
+          <p class="text-gray-400 mt-2">Handle inbound leads, schedule consultations, coordinate with clients.</p>
+        </div>
+        <div class="text-center p-6">
+          <div class="text-4xl mb-4">🛒</div>
+          <h3 class="text-xl font-bold">E-commerce Stores</h3>
+          <p class="text-gray-400 mt-2">Customer inquiries, supplier messages, order issues — all organized.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gray-900">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">Onboarding Checklist</h2>
+      <div class="bg-gray-800 rounded-2xl p-8">
+        <ol class="space-y-4">
+          <li class="flex items-start gap-4">
+            <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 font-bold">1</div>
+            <div><h4 class="font-bold">Connect Email</h4><p class="text-gray-400 text-sm">Grant secure access to Gmail, Outlook, or business email</p></div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 font-bold">2</div>
+            <div><h4 class="font-bold">Set Preferences</h4><p class="text-gray-400 text-sm">Define your tone, response times, priority rules</p></div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 font-bold">3</div>
+            <div><h4 class="font-bold">Define Workflows</h4><p class="text-gray-400 text-sm">Tell us how to handle different email types</p></div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 font-bold">4</div>
+            <div><h4 class="font-bold">Train the AI</h4><p class="text-gray-400 text-sm">2-3 days of learning your style and preferences</p></div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 font-bold">5</div>
+            <div><h4 class="font-bold">Go Live</h4><p class="text-gray-400 text-sm">Your inbox is now managed 24/7</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="py-24 bg-gray-950">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Simple Pricing</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <h3 class="text-xl font-bold">Starter</h3>
+          <div class="my-4"><span class="text-4xl font-bold">$499</span><span class="text-gray-400">/mo</span></div>
+          <ul class="space-y-2 text-gray-300 mb-6">
+            <li>✅ Up to 500 emails/month</li>
+            <li>✅ Auto-classification</li>
+            <li>✅ Draft responses</li>
+            <li>✅ Priority flagging</li>
+          </ul>
+          <a href="#contact" class="block text-center bg-gray-700 py-3 rounded-xl font-bold">Get Started</a>
+        </div>
+        
+        <div class="bg-gradient-to-b from-blue-600 to-blue-700 rounded-2xl p-6 border-2 border-blue-400 relative card-glow">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-500 px-4 py-1 rounded-full text-sm font-bold">Most Popular</div>
+          <h3 class="text-xl font-bold">Growth</h3>
+          <div class="my-4"><span class="text-4xl font-bold">$999</span><span class="text-blue-200">/mo</span></div>
+          <ul class="space-y-2 text-white mb-6">
+            <li>✅ Up to 2,000 emails/month</li>
+            <li>✅ Meeting coordination</li>
+            <li>✅ Custom workflows</li>
+            <li>✅ Priority support</li>
+          </ul>
+          <a href="#contact" class="block text-center bg-white text-blue-700 py-3 rounded-xl font-bold">Get Started</a>
+        </div>
+        
+        <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <h3 class="text-xl font-bold">Enterprise</h3>
+          <div class="my-4"><span class="text-4xl font-bold">$1,999</span><span class="text-gray-400">/mo</span></div>
+          <ul class="space-y-2 text-gray-300 mb-6">
+            <li>✅ Unlimited emails</li>
+            <li>✅ Multiple inboxes</li>
+            <li>✅ Custom integrations</li>
+            <li>✅ Dedicated manager</li>
+          </ul>
+          <a href="#contact" class="block text-center bg-gray-700 py-3 rounded-xl font-bold">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-24 bg-gradient-to-r from-blue-600 to-blue-500">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4">Stop Drowning in Email</h2>
+      <p class="text-xl text-blue-100 mb-8">Get your time back. Let AI handle the inbox.</p>
+      <a href="mailto:tigha66@gmail.com?subject=InboxAI%20Consultation&body=Hi%2C%0A%0AI%27m%20interested%20in%20InboxAI%20for%20my%20business.%0A%0ACompany%3A%20%0AEmails%20per%20day%3A%20%0ACurrent%20inbox%20problems%3A%20%0A%0AThanks!" class="inline-block bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100">Book Free Consultation</a>
+    </div>
+  </section>
+
+  <footer class="bg-gray-950 py-8 text-center text-gray-500">
+    <p>© 2026 InboxAI. B2B Email Management Service.</p>
+  </footer>
+</body>
+</html>
